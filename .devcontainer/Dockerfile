@@ -1,4 +1,4 @@
-FROM verilator/verilator:v5.038@sha256:a9a7ceedff0bf987f8d4dbb83bbd0ef18fc1f203e70ff1e0caa46874113a2da8 AS verilator
+FROM verilator/verilator:v5.054@sha256:da7845c38c2ab84133661a1b1e2d717d028fe0bc629cc06c77bb80571e610448 AS verilator
 
 FROM mcr.microsoft.com/devcontainers/base:trixie@sha256:b8c3669fb4cc652621b3386517c40ab3e151e827de958d6fe75528798ffb5727
 
